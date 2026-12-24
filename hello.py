@@ -1,5 +1,5 @@
-# Ask for the user's name and store it in a variable
 name = input("What is your name? ")
+abap_years = input("years in abap ? ")
+total_years = int(abap_years) + 5
 
-# Print a greeting that includes the name
-print(f"Hello, {name}! Welcome to Python.")
+print(f"Hello, {name}, total abap years {total_years}")
